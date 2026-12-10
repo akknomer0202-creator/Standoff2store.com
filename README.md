@@ -1,1 +1,0 @@
-# Standoff2store.com
